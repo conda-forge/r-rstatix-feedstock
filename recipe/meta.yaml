@@ -3,7 +3,7 @@
 
 package:
   name: r-rstatix
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b71a99d3cebdcf9acb96b2ce97bee12df618c7e1875aabb7851f3fc8e0b5dd19
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
